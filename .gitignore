@@ -224,5 +224,4 @@ __pycache__/
 data/
 models/
 api/*.joblib
-loadtest/
 .env
