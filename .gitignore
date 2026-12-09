@@ -225,3 +225,5 @@ data/
 models/
 api/*.joblib
 .env
+
+mlruns/

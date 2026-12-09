@@ -1,0 +1,9 @@
+{
+  "model_features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ]
+}
