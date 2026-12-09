@@ -223,6 +223,6 @@ __pycache__/
 .ipynb_checkpoints/
 data/
 models/
-api/
+api/*.joblib
 loadtest/
 .env
